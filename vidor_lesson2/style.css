@@ -1,0 +1,10 @@
+body {
+  background: linear-gradient(to bottom, #007bff, #e1f77f);
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: black;
+  font-family: sans-serif;
+}
